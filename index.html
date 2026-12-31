@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<meta name="theme-color" content="#111827"><title>Reinos de Eldora</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+<header><div><b>⚔ REINOS DE ELDORA</b><small id="region">Vila Inicial</small></div><div class="stats"><span id="lv">Nv. 1</span><span id="hp">❤ 100/100</span><span id="xp">XP 0/30</span></div></header>
+<main><canvas id="world" width="960" height="600"></canvas>
+<div id="toast">Explore o mundo e encontre missões!</div>
+<div class="hud"><div class="info"><div><b>Missão</b><span id="quest">Fale com o Ancião na vila.</span></div><div><b>Atributos</b><span id="attrs">Força 5 · Defesa 5 · Agilidade 5</span></div><div><b>Inventário</b><span id="bag">Poções 2 · Moedas 0</span></div></div>
+<div class="actions"><button id="hit">⚔<small>Atacar</small></button><button id="skill">✦<small>Especial</small></button><button id="potion">🧪<small>Poção</small></button><button id="talk">💬<small>Falar</small></button><button id="cheats">⚙<small>Poderes</small></button></div></div>
+</main><footer><span>Joystick: mover · Teclado: WASD ou setas</span><button id="save">Salvar</button><button id="reset">Reiniciar</button></footer></div>
+<div id="joystick"><div id="stick"></div></div>
+<div id="modal" class="shade hidden"><section class="panel"><button class="x" id="close">✕</button><h2 id="modalTitle">Painel</h2><div id="modalBody"></div></section></div>
+<script src="game.js"></script></body></html>
